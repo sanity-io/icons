@@ -180,8 +180,8 @@ catalogs:
       specifier: ^8.16.0
       version: 8.16.0
     '@sanity/functions':
-      specifier: ^1.11.0
-      version: 1.11.0
+      specifier: ^1.12.1
+      version: 1.12.1
     '@sanity/tsdown-config':
       specifier: ^0.31.4
       version: 0.31.4
@@ -284,7 +284,7 @@ importers:
         version: 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/functions':
         specifier: 'catalog:'
-        version: 1.11.0(@aws-lite/client@0.24.1)(@aws-lite/dynamodb@0.3.9)(@aws-lite/lambda@0.1.5)(@aws-lite/sns@0.0.8)(@aws-lite/sqs@0.2.4)
+        version: 1.12.1(@aws-lite/client@0.24.1)(@aws-lite/dynamodb@0.3.9)(@aws-lite/lambda@0.1.5)(@aws-lite/sns@0.0.8)(@aws-lite/sqs@0.2.4)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
@@ -3908,8 +3908,8 @@ packages:
     engines: {node: '>=22.12'}
     hasBin: true
 
-  '@sanity/functions@1.11.0':
-    resolution: {integrity: sha512-LZ1r4SGKP65yLC7/pCFXFAzFvUUKC3iUEktPlgrPLnxFYairylwuhP/pHWjZbArEfFtT/RUdxdYiXjvi5ENo1A==}
+  '@sanity/functions@1.12.1':
+    resolution: {integrity: sha512-S/d7Tl1RTUs+u8sHiAnGbwTxf2jlE5quTi/V9ym//VFi94lz+zqpcTgWGOEzFG0jb1wlJGorlBR8Hlpe4x0bLA==}
     engines: {node: '>=22'}
     peerDependencies:
       '@aws-lite/client': ^0.24.1
@@ -8331,10 +8331,12 @@ packages:
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku@0.28.1:
     resolution: {integrity: sha512-l899L8rSywcq9OLHf8JNQKpgyrBUL7UNJ7JqefoSVy0oYaFpdf3HoF72EVQFNWYr9HqMw0nGw1r1DefNujOnLQ==}
@@ -11788,13 +11790,14 @@ snapshots:
       - jsdom
       - vitest
 
-  '@sanity/functions@1.11.0(@aws-lite/client@0.24.1)(@aws-lite/dynamodb@0.3.9)(@aws-lite/lambda@0.1.5)(@aws-lite/sns@0.0.8)(@aws-lite/sqs@0.2.4)':
+  '@sanity/functions@1.12.1(@aws-lite/client@0.24.1)(@aws-lite/dynamodb@0.3.9)(@aws-lite/lambda@0.1.5)(@aws-lite/sns@0.0.8)(@aws-lite/sqs@0.2.4)':
     dependencies:
       '@aws-lite/client': 0.24.1
       '@aws-lite/dynamodb': 0.3.9
       '@aws-lite/lambda': 0.1.5
       '@aws-lite/sns': 0.0.8
       '@aws-lite/sqs': 0.2.4
+      parse-duration: 2.1.11
 
   '@sanity/generate-help-url@4.0.0': {}
 
