@@ -5,9 +5,10 @@
 // pulls icon code into the initial bundle.
 //
 // The `./deprecations` re-export is type-only in practice: it holds a generated `@deprecated`
-// `never`-typed tombstone per icon (declaration-only, nothing at runtime), so that
+// `Tombstone`-typed declaration per icon (declaration-only, nothing at runtime), so that
 // `import {RocketIcon} from '@sanity/icons'` explains where the icon lives now instead of
-// failing with a bare "has no exported member" error, as if the icon had been deleted.
+// failing with a bare "has no exported member" error, as if the icon had been deleted, and every
+// use of it fails type checking with a message naming the subpath to import from.
 
 export * from './deprecations'
 

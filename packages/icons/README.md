@@ -53,8 +53,12 @@ The root entry exposes the dynamic `<Icon>` component, the `icons` map, the `ico
 and their types. Individual icons are not re-exported from the root (these barrel exports were
 deprecated in v4 and removed in v5): import them from their subpath as shown above. If you
 import an icon from the root anyway, the import still fails to resolve at runtime, but the
-types resolve to a `@deprecated` `never`-typed tombstone whose message points at the subpath
-the icon lives on – so a moved icon is not mistaken for a deleted one.
+types resolve to a `@deprecated` tombstone, and any use of it fails type checking with a message
+that names the subpath the icon lives on – so a moved icon is not mistaken for a deleted one:
+
+```text
+Type 'Tombstone<"`RocketIcon` was removed from the `@sanity/icons` root entry, import it from `@sanity/icons/Rocket`">' is not assignable to type 'ComponentType | ReactNode'.
+```
 
 Every entry in the `icons` map is a `React.lazy` component over the icon's subpath module, so
 importing the root entry pulls no icon code into your bundle – each icon is fetched as its own
