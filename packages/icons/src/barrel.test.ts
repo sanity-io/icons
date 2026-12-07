@@ -29,10 +29,23 @@ const dynamicExportNames = [
   'icons',
 ]
 
+function tombstoneMessage(exportName: string) {
+  return `\`${exportName}Icon\` was removed from the \`@sanity/icons\` root entry, import it from \`@sanity/icons/${exportName}\``
+}
+
 const barrelProbe = path.join(SRC_PATH, '__probe_barrel__.ts')
 const movedIconProbe = path.join(SRC_PATH, '__probe_moved_barrel_icon__.ts')
 const deletedIconProbe = path.join(SRC_PATH, '__probe_deleted_barrel_icon__.ts')
 const subpathProbe = path.join(SRC_PATH, '__probe_subpath__.ts')
+
+// One probe per way a moved icon gets used, each of which must fail type checking.
+const movedIconUseProbes = {
+  // e.g. the `icon` option of a Sanity schema type
+  value: path.join(SRC_PATH, '__probe_moved_barrel_icon_value__.ts'),
+  JSX: path.join(SRC_PATH, '__probe_moved_barrel_icon_jsx__.tsx'),
+  call: path.join(SRC_PATH, '__probe_moved_barrel_icon_call__.ts'),
+  type: path.join(SRC_PATH, '__probe_moved_barrel_icon_type__.ts'),
+}
 
 // In-memory consumer files probing the import styles against the source entry points
 // (the same modules the published `exports` map points to in development).
@@ -48,10 +61,30 @@ const probes: Record<string, string> = {
   ].join('\n'),
   [movedIconProbe]: [
     `import {AccessDeniedIcon} from './index'`,
-    // Only a `never`-typed value is assignable to `never`, so this line proves the tombstone
-    // has exactly the declared type.
-    `const tombstone: never = AccessDeniedIcon`,
-    `console.log(tombstone)`,
+    `console.log(AccessDeniedIcon)`,
+    ``,
+  ].join('\n'),
+  [movedIconUseProbes.value]: [
+    `import type {ComponentType, ReactNode} from 'react'`,
+    `import {AccessDeniedIcon} from './index'`,
+    `const schemaType: {icon?: ComponentType | ReactNode} = {icon: AccessDeniedIcon}`,
+    `console.log(schemaType)`,
+    ``,
+  ].join('\n'),
+  [movedIconUseProbes.JSX]: [
+    `import {AccessDeniedIcon} from './index'`,
+    `console.log(<AccessDeniedIcon />)`,
+    ``,
+  ].join('\n'),
+  [movedIconUseProbes.call]: [
+    `import {AccessDeniedIcon} from './index'`,
+    `console.log(AccessDeniedIcon({}))`,
+    ``,
+  ].join('\n'),
+  [movedIconUseProbes.type]: [
+    `import type {ComponentProps} from 'react'`,
+    `import {AccessDeniedIcon} from './index'`,
+    `export type AccessDeniedIconProps = ComponentProps<typeof AccessDeniedIcon>`,
     ``,
   ].join('\n'),
   [deletedIconProbe]: [
@@ -119,9 +152,8 @@ describe('root entry surface', () => {
     expect(getDeprecations(barrelProbe)).toEqual([])
   })
 
-  test('importing a moved icon from the barrel resolves to a deprecated `never` tombstone', () => {
-    // The import is not a hard type error – the `const tombstone: never = …` line in the probe
-    // only type-checks because the export exists and is typed `never`.
+  test('importing a moved icon from the barrel resolves to a deprecated tombstone', () => {
+    // The import itself is not a hard type error, unlike an icon that never existed…
     expect(getSemanticErrors(movedIconProbe)).toEqual([])
 
     // …but every use of it is flagged as deprecated, which is what strikes the import through
@@ -134,6 +166,18 @@ describe('root entry surface', () => {
       ),
     ).toContain(`'AccessDeniedIcon' is deprecated.`)
   })
+
+  test.each(Object.entries(movedIconUseProbes))(
+    'using a moved icon in %s position fails type checking with a message naming its subpath',
+    (_position, probe) => {
+      const messages = getSemanticErrors(probe).map((diagnostic) =>
+        ts.flattenDiagnosticMessageText(diagnostic.messageText, '\n'),
+      )
+
+      expect(messages.length).toBeGreaterThan(0)
+      expect(messages.join('\n')).toContain(tombstoneMessage('AccessDenied'))
+    },
+  )
 
   test('importing an icon that never existed from the barrel is still a hard type error', () => {
     const errors = getSemanticErrors(deletedIconProbe)
@@ -149,7 +193,7 @@ describe('root entry surface', () => {
     expect(getDeprecations(subpathProbe)).toEqual([])
   })
 
-  test('every icon has a `@deprecated` `never` tombstone pointing at its subpath, and nothing more', () => {
+  test('every icon has a `@deprecated` tombstone pointing at its subpath, and nothing more', () => {
     const program = languageService.getProgram()
     if (!program) throw new Error('no program')
 
@@ -178,7 +222,9 @@ describe('root entry surface', () => {
       if (!declaration) throw new Error(`no value declaration for ${exportName}Icon`)
 
       const type = checker.getTypeOfSymbolAtLocation(symbol, declaration)
-      expect(type.flags & ts.TypeFlags.Never, `${exportName}Icon is typed \`never\``).toBeTruthy()
+      expect(checker.typeToString(type, undefined, ts.TypeFormatFlags.NoTruncation)).toBe(
+        `Tombstone<"${tombstoneMessage(exportName)}">`,
+      )
 
       const deprecated = symbol
         .getJsDocTags(checker)

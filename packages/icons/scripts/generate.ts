@@ -176,22 +176,27 @@ async function writeIconsMap(files: IconMeta[]) {
 // v5 removed the deprecated per-icon barrel exports, but a bare removal turns
 // `import {RocketIcon} from '@sanity/icons'` into TS2305 ("has no exported member"), which is
 // indistinguishable from the icon having been deleted. So the root entry keeps a *declaration-only*
-// tombstone per icon: `export declare const RocketIcon: never` with a `@deprecated` tag pointing at
-// the icon's own subpath. `declare` is erased from the runtime output – the root entry still ships
-// no icon code, and bundlers/Node.js still reject the import – but in the type system the name
-// resolves, the editor strikes it through, and the tag says where the import lives now. The `never`
-// type marks the value as unusable, since it does not exist at runtime.
+// tombstone per icon: `export declare const RocketIcon: Tombstone<'…'>` with a `@deprecated` tag
+// pointing at the icon's own subpath. `declare` is erased from the runtime output – the root entry
+// still ships no icon code, and bundlers/Node.js still reject the import – but in the type system
+// the name resolves, the editor strikes it through, and the tag says where the import lives now.
+// The `Tombstone` type makes every use (`icon: RocketIcon`, `<RocketIcon />`, `RocketIcon()`,
+// `ComponentProps<typeof RocketIcon>`) a type error whose message names the subpath, just as the
+// import fails at runtime. A `never` type would not: it is assignable to everything, so most of
+// those uses would type-check and only fail later, in the bundler.
 async function writeDeprecations(files: IconMeta[]) {
+  const importTypes = `import type {Tombstone} from './tombstone'`
+
   const stubs = files
     .map(
       (f) =>
-        `/**\n * @deprecated \`${f.componentName}\` is no longer exported from the \`@sanity/icons\` root entry (removed in v5) – the icon itself still exists. Import it from its own subpath instead: \`import {${f.componentName}} from '@sanity/icons/${f.exportName}'\`\n */\nexport declare const ${f.componentName}: never`,
+        `/**\n * @deprecated \`${f.componentName}\` is no longer exported from the \`@sanity/icons\` root entry (removed in v5) – the icon itself still exists. Import it from its own subpath instead: \`import {${f.componentName}} from '@sanity/icons/${f.exportName}'\`\n */\nexport declare const ${f.componentName}: Tombstone<'\`${f.componentName}\` was removed from the \`@sanity/icons\` root entry, import it from \`@sanity/icons/${f.exportName}\`'>`,
     )
     .join('\n\n')
 
   const {code} = await format(
     SRC_DEPRECATIONS_PATH,
-    [GENERATED_BANNER, stubs].join('\n\n'),
+    [GENERATED_BANNER, importTypes, stubs].join('\n\n'),
     formatConfig,
   )
 
