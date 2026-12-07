@@ -27,8 +27,8 @@
     "@types/node": "catalog:",
     "eslint-plugin-storybook": "^11.0.2",
     "knip": "^6.53.0",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2007",
     "typescript": "catalog:"
   },
