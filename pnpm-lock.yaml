@@ -177,8 +177,8 @@ catalogs:
       specifier: ^0.34.1
       version: 0.34.1
     '@sanity/client':
-      specifier: ^8.16.0
-      version: 8.16.0
+      specifier: ^8.18.0
+      version: 8.18.0
     '@sanity/functions':
       specifier: ^1.12.1
       version: 1.12.1
@@ -281,7 +281,7 @@ importers:
         version: 0.34.1(@sanity/cli-build@7.2.0(a1e57da673354d420d80f3c1174b039a))(jiti@2.7.0)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@sanity/client':
         specifier: 'catalog:'
-        version: 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+        version: 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/functions':
         specifier: 'catalog:'
         version: 1.12.1(@aws-lite/client@0.24.1)(@aws-lite/dynamodb@0.3.9)(@aws-lite/lambda@0.1.5)(@aws-lite/sns@0.0.8)(@aws-lite/sqs@0.2.4)
@@ -293,7 +293,7 @@ importers:
     devDependencies:
       '@sanity/client':
         specifier: 'catalog:'
-        version: 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+        version: 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/icons':
         specifier: workspace:*
         version: link:../../packages/icons
@@ -456,7 +456,7 @@ importers:
         version: 2.6.2
       '@sanity/client':
         specifier: 'catalog:'
-        version: 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+        version: 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/tsconfig':
         specifier: ^2.2.1
         version: 2.2.1
@@ -3866,8 +3866,8 @@ packages:
     resolution: {integrity: sha512-hITQbBmzsECXXd+vJkbpk0sA0Mc31imOcq4MCRRel7aZyQ9CdTZQyJn0y6f9AHg4UQ2d4mitQqke92J6fpqRmQ==}
     engines: {node: '>=20'}
 
-  '@sanity/client@8.16.0':
-    resolution: {integrity: sha512-x6VKopU1Rt2mp3YBQRBIyWE2ebzqc4sMwUbQJJzIzNS0TMnNURvHe/z1qo/bDIph37B5vYvfWIT7Js6SPAQkUQ==}
+  '@sanity/client@8.18.0':
+    resolution: {integrity: sha512-TnTpFoVOpiapDOHgEYwKcqjSB/Pp9ze3WJAX5BJ9BbXrT0bO+XtgoE8XKTszkI3rg8iZcxFPBrEvicZIi9CiHw==}
     engines: {node: '>=22.12.0'}
 
   '@sanity/codegen@8.3.1':
@@ -11236,7 +11236,7 @@ snapshots:
 
   '@sanity/access-ui@6.23.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(vitest@5.1.0)':
     dependencies:
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/icons': link:packages/icons
       '@sanity/ui': 4.4.12(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       react: 19.3.1
@@ -11421,7 +11421,7 @@ snapshots:
       '@inquirer/core': 12.1.0(@types/node@26.6.6)
       '@inquirer/prompts': 8.8.0(@types/node@26.6.6)
       '@oclif/core': 4.14.0
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       boxen: 8.0.1
       empathic: 2.1.0
       get-it: 9.7.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11464,7 +11464,7 @@ snapshots:
       '@inquirer/core': 12.1.0(@types/node@26.6.6)
       '@inquirer/prompts': 8.8.0(@types/node@26.6.6)
       '@oclif/core': 4.14.0
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       boxen: 8.0.1
       empathic: 2.1.0
       get-it: 9.7.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11509,13 +11509,13 @@ snapshots:
       '@sanity/blueprints': 0.33.0(@sanity/cli-build@7.2.0(8417d543e60b5f2724edcabbbec9993b))(jiti@2.7.0)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@sanity/cli-build': 7.2.0(8417d543e60b5f2724edcabbbec9993b)
       '@sanity/cli-core': 3.15.0(@noble/hashes@2.4.0)(@types/node@26.6.6)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(esbuild@0.28.2)(jsdom@31.0.1(@noble/hashes@2.4.0))(oxc-transform-react@0.158.0)(vitest@5.1.0)(yaml@2.9.1)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/codegen': 8.3.1(oxfmt@0.79.0)(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@sanity/descriptors': 1.3.0
       '@sanity/export': 7.1.1(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/generate-help-url': 4.0.0
       '@sanity/id-utils': 1.1.0
-      '@sanity/import': 7.1.1(@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/import': 7.1.1(@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/migrate': 8.0.5(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)
       '@sanity/runtime-cli': 17.21.3(226432f207e2ade569b9060d4ffbf7e8)
       '@sanity/schema': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11617,13 +11617,13 @@ snapshots:
       '@sanity/blueprints': 0.33.0(@sanity/cli-build@7.2.0(a1e57da673354d420d80f3c1174b039a))(jiti@2.7.0)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@sanity/cli-build': 7.2.0(a1e57da673354d420d80f3c1174b039a)
       '@sanity/cli-core': 3.15.0(@noble/hashes@2.4.0)(@types/node@26.6.6)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(esbuild@0.28.2)(jsdom@31.0.1(@noble/hashes@2.4.0))(oxc-transform-react@0.154.0)(vitest@5.1.0)(yaml@2.9.1)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/codegen': 8.3.1(oxfmt@0.79.0)(react@19.3.1)(supports-color@8.1.1)(typescript@7.0.2)
       '@sanity/descriptors': 1.3.0
       '@sanity/export': 7.1.1(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/generate-help-url': 4.0.0
       '@sanity/id-utils': 1.1.0
-      '@sanity/import': 7.1.1(@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/import': 7.1.1(@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/migrate': 8.0.5(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)
       '@sanity/runtime-cli': 17.21.3(66c9800dab7c24b1346979ad2244826a)
       '@sanity/schema': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11725,7 +11725,7 @@ snapshots:
       nanoid: 3.3.20
       rxjs: 7.8.2
 
-  '@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)':
+  '@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)':
     dependencies:
       eventsource: 5.1.5
       get-it: 9.7.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11834,10 +11834,10 @@ snapshots:
     dependencies:
       '@sanity/signed-urls': 2.0.6
 
-  '@sanity/import@7.1.1(@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)':
+  '@sanity/import@7.1.1(@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)':
     dependencies:
       '@sanity/asset-utils': 2.3.0
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/generate-help-url': 4.0.0
       '@sanity/mutator': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       get-it: 9.7.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11879,7 +11879,7 @@ snapshots:
 
   '@sanity/migrate@8.0.5(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)':
     dependencies:
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/mutate': 0.18.2(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)
       '@sanity/types': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/util': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -11900,7 +11900,7 @@ snapshots:
   '@sanity/mutate@0.18.2(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)':
     dependencies:
       '@isaacs/ttlcache': 2.1.5
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/diff-match-patch': 3.2.1
       '@sanity/uuid': 3.0.3
       hotscript: 1.0.13
@@ -11939,9 +11939,9 @@ snapshots:
     transitivePeerDependencies:
       - '@sanity/types'
 
-  '@sanity/preview-url-secret@4.1.5(@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))':
+  '@sanity/preview-url-secret@4.1.5(@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))':
     dependencies:
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/uuid': 3.0.3
 
   '@sanity/prism-groq@1.1.2': {}
@@ -11958,7 +11958,7 @@ snapshots:
       '@sanity/blueprints-parser': 0.5.0
       '@sanity/cli-build': 7.2.0(8417d543e60b5f2724edcabbbec9993b)
       '@sanity/cli-core': 3.15.0(@noble/hashes@2.4.0)(@types/node@26.6.6)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(esbuild@0.28.2)(jsdom@31.0.1(@noble/hashes@2.4.0))(oxc-transform-react@0.158.0)(vitest@5.1.0)(yaml@2.9.1)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       adm-zip: 0.6.1
       array-treeify: 0.2.0
       cardinal: 2.1.1
@@ -12024,7 +12024,7 @@ snapshots:
       '@sanity/blueprints-parser': 0.5.0
       '@sanity/cli-build': 7.2.0(a1e57da673354d420d80f3c1174b039a)
       '@sanity/cli-core': 3.15.0(@noble/hashes@2.4.0)(@types/node@26.6.6)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(esbuild@0.28.2)(jsdom@31.0.1(@noble/hashes@2.4.0))(oxc-transform-react@0.154.0)(vitest@5.1.0)(yaml@2.9.1)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       adm-zip: 0.6.1
       array-treeify: 0.2.0
       cardinal: 2.1.1
@@ -12105,7 +12105,7 @@ snapshots:
   '@sanity/sdk-react@3.12.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(immer@11.2.10)(jsdom@31.0.1(@noble/hashes@2.4.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))(vitest@5.1.0)(xstate@5.33.4)':
     dependencies:
       '@module-federation/runtime': 2.9.3
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/message-protocol': 0.24.0
       '@sanity/sdk': 3.12.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(immer@11.2.10)(jsdom@31.0.1(@noble/hashes@2.4.0))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))(vitest@5.1.0)(xstate@5.33.4)
       '@sanity/types': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -12127,7 +12127,7 @@ snapshots:
   '@sanity/sdk@3.12.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(immer@11.2.10)(jsdom@31.0.1(@noble/hashes@2.4.0))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))(vitest@5.1.0)(xstate@5.33.4)':
     dependencies:
       '@sanity/bifur-client': 2.0.2
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/comlink': 4.0.3
       '@sanity/diff-match-patch': 3.2.1
       '@sanity/diff-patch': 7.0.0
@@ -12205,7 +12205,7 @@ snapshots:
 
   '@sanity/types@6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)':
     dependencies:
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/media-library-types': 1.8.0(@sanity/types@6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
       '@types/react': 19.3.0
     transitivePeerDependencies:
@@ -12247,7 +12247,7 @@ snapshots:
     dependencies:
       '@date-fns/tz': 1.5.0
       '@date-fns/utc': 2.1.1
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/types': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       date-fns: 4.4.0
       get-it: 9.7.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -12265,7 +12265,7 @@ snapshots:
 
   '@sanity/validation@6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(typescript@7.0.2)(vitest@5.1.0)':
     dependencies:
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/id-utils': 1.1.0
       '@sanity/schema': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/types': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
@@ -12324,7 +12324,7 @@ snapshots:
       '@rexxars/react-json-inspector': 9.0.1(react@19.3.1)
       '@rexxars/react-split-pane': 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@sanity-labs/groq-wasm': 1.2.0
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/color': 3.0.9
       '@sanity/icons': link:packages/icons
       '@sanity/lezer-groq': 1.0.4
@@ -15943,7 +15943,7 @@ snapshots:
     dependencies:
       '@hookform/resolvers': 6.0.2(@standard-schema/spec@1.1.0)(ajv@8.20.0)(react-hook-form@7.92.0(@types/react@19.3.0)(react@19.3.1))(valibot@1.5.0(typescript@7.0.2))(zod@4.6.7)
       '@reduxjs/toolkit': 2.14.0(@types/react@19.3.0)(react-redux@9.3.1(@types/react@19.3.0)(react@19.3.1)(redux@5.0.1))(react@19.3.1)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/color': 3.0.9
       '@sanity/icons': link:packages/icons
       '@sanity/ui': 4.4.12(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
@@ -16030,7 +16030,7 @@ snapshots:
       '@sanity/asset-utils': 2.3.0
       '@sanity/bifur-client': 3.0.1
       '@sanity/cli': 8.29.0(aa17559d16ff9fc987a49032b0e4f9ad)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/color': 3.0.9
       '@sanity/comlink': 4.0.3
       '@sanity/diff': 6.23.0
@@ -16048,7 +16048,7 @@ snapshots:
       '@sanity/mutate': 0.18.2(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)
       '@sanity/mutator': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/presentation-comlink': 2.2.3(@sanity/types@6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
-      '@sanity/preview-url-secret': 4.1.5(@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
+      '@sanity/preview-url-secret': 4.1.5(@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
       '@sanity/prism-groq': 1.1.2
       '@sanity/schema': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/sdk': 3.12.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(immer@11.2.10)(jsdom@31.0.1(@noble/hashes@2.4.0))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))(vitest@5.1.0)(xstate@5.33.4)
@@ -16187,7 +16187,7 @@ snapshots:
       '@sanity/asset-utils': 2.3.0
       '@sanity/bifur-client': 3.0.1
       '@sanity/cli': 8.29.0(1893cc6b2904253dedb1a0bd1b2bd5b5)
-      '@sanity/client': 8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
+      '@sanity/client': 8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/color': 3.0.9
       '@sanity/comlink': 4.0.3
       '@sanity/diff': 6.23.0
@@ -16205,7 +16205,7 @@ snapshots:
       '@sanity/mutate': 0.18.2(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)(xstate@5.33.4)
       '@sanity/mutator': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/presentation-comlink': 2.2.3(@sanity/types@6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
-      '@sanity/preview-url-secret': 4.1.5(@sanity/client@8.16.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
+      '@sanity/preview-url-secret': 4.1.5(@sanity/client@8.18.0(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0))
       '@sanity/prism-groq': 1.1.2
       '@sanity/schema': 6.23.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(jsdom@31.0.1(@noble/hashes@2.4.0))(vitest@5.1.0)
       '@sanity/sdk': 3.12.0(@types/react@19.3.0)(@vitest/browser-playwright@5.1.0)(@vitest/ui@5.1.0)(immer@11.2.10)(jsdom@31.0.1(@noble/hashes@2.4.0))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))(vitest@5.1.0)(xstate@5.33.4)
