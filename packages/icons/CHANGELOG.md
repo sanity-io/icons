@@ -1,5 +1,11 @@
 # @sanity/icons
 
+## 5.4.1
+
+### Patch Changes
+
+- [#333](https://github.com/sanity-io/icons/pull/333) [`01b6afb`](https://github.com/sanity-io/icons/commit/01b6afb190f84f4ed48a1b0e9270a50bee6ad716) Thanks [@stipsan](https://github.com/stipsan)! - Using an icon that moved from the root entry to its own subpath, like `icon: CalendarIcon` with `CalendarIcon` imported from `@sanity/icons`, now fails type checking with an error that names the subpath to import it from (`@sanity/icons/Calendar`). Before, these names were typed `never`, so most uses passed type checking and only failed later, when the bundler reported a missing export.
+
 ## 5.4.0
 
 ### Minor Changes
