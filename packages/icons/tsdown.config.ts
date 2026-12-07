@@ -1,4 +1,5 @@
 import {defineConfig} from '@sanity/tsdown-config'
+import type {UserConfig} from 'tsdown'
 
 // The root barrel plus one entry point per icon. The object-with-glob form maps
 // e.g. `src/exports/AccessDenied.tsx` → `@sanity/icons/AccessDenied`; the matched
@@ -9,7 +10,7 @@ import {defineConfig} from '@sanity/tsdown-config'
 // The `Icon` component, `iconImports`, and the `icons` map are not entries: only the
 // root barrel imports them, so they are inlined into `dist/index.js` (the per-icon
 // `import()` calls still resolve to the per-icon entry chunks).
-export default defineConfig({
+const config: Promise<UserConfig> = defineConfig({
   tsconfig: './tsconfig.dist.json',
   entry: [
     './src/index.ts',
@@ -18,3 +19,5 @@ export default defineConfig({
     },
   ],
 })
+
+export default config
