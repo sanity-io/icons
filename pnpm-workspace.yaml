@@ -23,7 +23,7 @@ catalog:
   '@sanity/client': ^8.18.0
   '@sanity/functions': ^1.12.1
   '@sanity/tsdown-config': ^0.35.5
-  '@sanity/ui': ^4.4.15
+  '@sanity/ui': ^4.4.16
   '@types/node': ^26.6.11
   '@types/react': ^19.3.3
   '@types/react-dom': ^19.3.0
