@@ -15,7 +15,7 @@
     "react": "catalog:",
     "react-dom": "catalog:",
     "sanity": "catalog:",
-    "sanity-plugin-media": "^7.0.0",
+    "sanity-plugin-media": "^7.1.2",
     "styled-components": "catalog:"
   },
   "devDependencies": {
