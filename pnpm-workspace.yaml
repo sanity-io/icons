@@ -21,7 +21,7 @@ catalogMode: prefer
 catalog:
   '@sanity/blueprints': ^0.39.0
   '@sanity/client': ^8.18.0
-  '@sanity/functions': ^1.12.1
+  '@sanity/functions': ^1.13.0
   '@sanity/tsdown-config': ^0.35.5
   '@sanity/ui': ^4.4.15
   '@types/node': ^26.6.11
