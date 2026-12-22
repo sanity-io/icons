@@ -509,6 +509,9 @@ importers:
       mkdirp:
         specifier: ^3.0.1
         version: 3.0.1
+      oxc-transform-react:
+        specifier: 'catalog:'
+        version: 0.164.0
       oxfmt:
         specifier: ^0.84.0
         version: 0.84.0

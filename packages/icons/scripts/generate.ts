@@ -37,6 +37,8 @@ const GENERATED_BANNER = `/* THIS FILE IS AUTO-GENERATED – DO NOT EDIT */`
 //
 // Icons are wrapped in `React.forwardRef` (instead of relying on React 19's ref-as-prop
 // model) so refs attach on React 18 too – the `react` peer dependency range spans both.
+// `tsdown.config.ts` unwraps `forwardRef` and removes `ref={ref}` in the `react-server` build,
+// so keep that shape here.
 const __TEMPLATE__ = `/* THIS FILE IS AUTO-GENERATED – DO NOT EDIT */
 
 import {forwardRef, type ForwardRefExoticComponent, type RefAttributes, type SVGProps} from 'react'

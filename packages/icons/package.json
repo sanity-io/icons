@@ -269,246 +269,1206 @@
   },
   "publishConfig": {
     "exports": {
-      ".": "./dist/index.js",
-      "./AccessDenied": "./dist/AccessDenied.js",
-      "./Activity": "./dist/Activity.js",
-      "./Add": "./dist/Add.js",
-      "./AddCircle": "./dist/AddCircle.js",
-      "./AddComment": "./dist/AddComment.js",
-      "./AddDocument": "./dist/AddDocument.js",
-      "./AddUser": "./dist/AddUser.js",
-      "./Api": "./dist/Api.js",
-      "./Archive": "./dist/Archive.js",
-      "./ArrowDown": "./dist/ArrowDown.js",
-      "./ArrowLeft": "./dist/ArrowLeft.js",
-      "./ArrowRight": "./dist/ArrowRight.js",
-      "./ArrowTopRight": "./dist/ArrowTopRight.js",
-      "./ArrowUp": "./dist/ArrowUp.js",
-      "./Asterisk": "./dist/Asterisk.js",
-      "./BarChart": "./dist/BarChart.js",
-      "./Basket": "./dist/Basket.js",
-      "./Bell": "./dist/Bell.js",
-      "./Bill": "./dist/Bill.js",
-      "./BinaryDocument": "./dist/BinaryDocument.js",
-      "./BlockContent": "./dist/BlockContent.js",
-      "./BlockElement": "./dist/BlockElement.js",
-      "./Blockquote": "./dist/Blockquote.js",
-      "./Bold": "./dist/Bold.js",
-      "./Bolt": "./dist/Bolt.js",
-      "./Book": "./dist/Book.js",
-      "./Bookmark": "./dist/Bookmark.js",
-      "./BookmarkFilled": "./dist/BookmarkFilled.js",
-      "./Bottle": "./dist/Bottle.js",
-      "./Bug": "./dist/Bug.js",
-      "./BulbFilled": "./dist/BulbFilled.js",
-      "./BulbOutline": "./dist/BulbOutline.js",
-      "./Calendar": "./dist/Calendar.js",
-      "./Case": "./dist/Case.js",
-      "./ChartUpward": "./dist/ChartUpward.js",
-      "./Checkmark": "./dist/Checkmark.js",
-      "./CheckmarkCircle": "./dist/CheckmarkCircle.js",
-      "./ChevronDown": "./dist/ChevronDown.js",
-      "./ChevronLeft": "./dist/ChevronLeft.js",
-      "./ChevronRight": "./dist/ChevronRight.js",
-      "./ChevronUp": "./dist/ChevronUp.js",
-      "./Circle": "./dist/Circle.js",
-      "./Clipboard": "./dist/Clipboard.js",
-      "./ClipboardImage": "./dist/ClipboardImage.js",
-      "./Clock": "./dist/Clock.js",
-      "./Close": "./dist/Close.js",
-      "./CloseCircle": "./dist/CloseCircle.js",
-      "./Code": "./dist/Code.js",
-      "./CodeBlock": "./dist/CodeBlock.js",
-      "./Cog": "./dist/Cog.js",
-      "./Collapse": "./dist/Collapse.js",
-      "./ColorWheel": "./dist/ColorWheel.js",
-      "./Comment": "./dist/Comment.js",
-      "./Component": "./dist/Component.js",
-      "./Compose": "./dist/Compose.js",
-      "./ComposeSparkles": "./dist/ComposeSparkles.js",
-      "./Confetti": "./dist/Confetti.js",
-      "./Controls": "./dist/Controls.js",
-      "./Copy": "./dist/Copy.js",
-      "./CreditCard": "./dist/CreditCard.js",
-      "./Crop": "./dist/Crop.js",
-      "./Cube": "./dist/Cube.js",
-      "./Dashboard": "./dist/Dashboard.js",
-      "./Database": "./dist/Database.js",
-      "./Desktop": "./dist/Desktop.js",
-      "./Diamond": "./dist/Diamond.js",
-      "./Document": "./dist/Document.js",
-      "./DocumentPdf": "./dist/DocumentPdf.js",
-      "./DocumentRemove": "./dist/DocumentRemove.js",
-      "./Documents": "./dist/Documents.js",
-      "./DocumentSheet": "./dist/DocumentSheet.js",
-      "./DocumentText": "./dist/DocumentText.js",
-      "./DocumentVideo": "./dist/DocumentVideo.js",
-      "./DocumentWord": "./dist/DocumentWord.js",
-      "./DocumentZip": "./dist/DocumentZip.js",
-      "./Dot": "./dist/Dot.js",
-      "./DoubleChevronDown": "./dist/DoubleChevronDown.js",
-      "./DoubleChevronLeft": "./dist/DoubleChevronLeft.js",
-      "./DoubleChevronRight": "./dist/DoubleChevronRight.js",
-      "./DoubleChevronUp": "./dist/DoubleChevronUp.js",
-      "./DoubleQuote": "./dist/DoubleQuote.js",
-      "./Download": "./dist/Download.js",
-      "./DragHandle": "./dist/DragHandle.js",
-      "./Drop": "./dist/Drop.js",
-      "./EarthAmericas": "./dist/EarthAmericas.js",
-      "./EarthGlobe": "./dist/EarthGlobe.js",
-      "./Edit": "./dist/Edit.js",
-      "./EllipsisHorizontal": "./dist/EllipsisHorizontal.js",
-      "./EllipsisVertical": "./dist/EllipsisVertical.js",
-      "./Empty": "./dist/Empty.js",
-      "./Enter": "./dist/Enter.js",
-      "./EnterRight": "./dist/EnterRight.js",
-      "./Envelope": "./dist/Envelope.js",
-      "./Equal": "./dist/Equal.js",
-      "./ErrorFilled": "./dist/ErrorFilled.js",
-      "./ErrorOutline": "./dist/ErrorOutline.js",
-      "./ErrorScreen": "./dist/ErrorScreen.js",
-      "./Expand": "./dist/Expand.js",
-      "./EyeClosed": "./dist/EyeClosed.js",
-      "./EyeOpen": "./dist/EyeOpen.js",
-      "./FaceHappy": "./dist/FaceHappy.js",
-      "./FaceIndifferent": "./dist/FaceIndifferent.js",
-      "./FaceSad": "./dist/FaceSad.js",
-      "./Feedback": "./dist/Feedback.js",
-      "./Filter": "./dist/Filter.js",
-      "./Folder": "./dist/Folder.js",
-      "./Generate": "./dist/Generate.js",
-      "./Github": "./dist/Github.js",
-      "./Groq": "./dist/Groq.js",
-      "./Hash": "./dist/Hash.js",
-      "./Heart": "./dist/Heart.js",
-      "./HeartFilled": "./dist/HeartFilled.js",
-      "./HelpCircle": "./dist/HelpCircle.js",
-      "./Highlight": "./dist/Highlight.js",
-      "./Home": "./dist/Home.js",
-      "./IceCream": "./dist/IceCream.js",
-      "./Image": "./dist/Image.js",
-      "./ImageRemove": "./dist/ImageRemove.js",
-      "./Images": "./dist/Images.js",
-      "./Inbox": "./dist/Inbox.js",
-      "./InfoFilled": "./dist/InfoFilled.js",
-      "./InfoOutline": "./dist/InfoOutline.js",
-      "./Inline": "./dist/Inline.js",
-      "./InlineElement": "./dist/InlineElement.js",
-      "./InsertAbove": "./dist/InsertAbove.js",
-      "./InsertBelow": "./dist/InsertBelow.js",
-      "./Italic": "./dist/Italic.js",
-      "./Joystick": "./dist/Joystick.js",
-      "./Json": "./dist/Json.js",
-      "./Launch": "./dist/Launch.js",
-      "./Leave": "./dist/Leave.js",
-      "./Lemon": "./dist/Lemon.js",
-      "./Link": "./dist/Link.js",
-      "./Linkedin": "./dist/Linkedin.js",
-      "./LinkRemoved": "./dist/LinkRemoved.js",
-      "./List": "./dist/List.js",
-      "./Lock": "./dist/Lock.js",
-      "./LogoJs": "./dist/LogoJs.js",
-      "./LogoTs": "./dist/LogoTs.js",
-      "./Marker": "./dist/Marker.js",
-      "./MarkerRemoved": "./dist/MarkerRemoved.js",
-      "./MasterDetail": "./dist/MasterDetail.js",
-      "./Menu": "./dist/Menu.js",
-      "./Microphone": "./dist/Microphone.js",
-      "./MicrophoneSlash": "./dist/MicrophoneSlash.js",
-      "./MobileDevice": "./dist/MobileDevice.js",
-      "./Moon": "./dist/Moon.js",
-      "./Number": "./dist/Number.js",
-      "./OkHand": "./dist/OkHand.js",
-      "./Olist": "./dist/Olist.js",
-      "./Overage": "./dist/Overage.js",
-      "./Package": "./dist/Package.js",
-      "./PanelLeft": "./dist/PanelLeft.js",
-      "./PanelRight": "./dist/PanelRight.js",
-      "./Pause": "./dist/Pause.js",
-      "./Pin": "./dist/Pin.js",
-      "./PinFilled": "./dist/PinFilled.js",
-      "./PinRemoved": "./dist/PinRemoved.js",
-      "./Play": "./dist/Play.js",
-      "./Plug": "./dist/Plug.js",
-      "./Presentation": "./dist/Presentation.js",
-      "./Progress50": "./dist/Progress50.js",
-      "./Progress75": "./dist/Progress75.js",
-      "./Projects": "./dist/Projects.js",
-      "./Publish": "./dist/Publish.js",
-      "./ReadOnly": "./dist/ReadOnly.js",
-      "./Redo": "./dist/Redo.js",
-      "./Refresh": "./dist/Refresh.js",
-      "./Remove": "./dist/Remove.js",
-      "./RemoveCircle": "./dist/RemoveCircle.js",
-      "./Reset": "./dist/Reset.js",
-      "./Restore": "./dist/Restore.js",
-      "./Retrieve": "./dist/Retrieve.js",
-      "./Retry": "./dist/Retry.js",
-      "./Revert": "./dist/Revert.js",
-      "./RhombusAdd": "./dist/RhombusAdd.js",
-      "./RhombusFilled": "./dist/RhombusFilled.js",
-      "./RhombusOutline": "./dist/RhombusOutline.js",
-      "./Robot": "./dist/Robot.js",
-      "./Rocket": "./dist/Rocket.js",
-      "./Schema": "./dist/Schema.js",
-      "./Search": "./dist/Search.js",
-      "./Select": "./dist/Select.js",
-      "./Share": "./dist/Share.js",
-      "./Sort": "./dist/Sort.js",
-      "./Sparkle": "./dist/Sparkle.js",
-      "./Sparkles": "./dist/Sparkles.js",
-      "./Spinner": "./dist/Spinner.js",
-      "./SplitHorizontal": "./dist/SplitHorizontal.js",
-      "./SplitVertical": "./dist/SplitVertical.js",
-      "./Square": "./dist/Square.js",
-      "./Stack": "./dist/Stack.js",
-      "./StackCompact": "./dist/StackCompact.js",
-      "./Star": "./dist/Star.js",
-      "./StarFilled": "./dist/StarFilled.js",
-      "./Stop": "./dist/Stop.js",
-      "./Strikethrough": "./dist/Strikethrough.js",
-      "./String": "./dist/String.js",
-      "./Sun": "./dist/Sun.js",
-      "./Sync": "./dist/Sync.js",
-      "./TabletDevice": "./dist/TabletDevice.js",
-      "./Tag": "./dist/Tag.js",
-      "./Tags": "./dist/Tags.js",
-      "./Target": "./dist/Target.js",
-      "./Task": "./dist/Task.js",
-      "./Terminal": "./dist/Terminal.js",
-      "./Text": "./dist/Text.js",
-      "./ThLarge": "./dist/ThLarge.js",
-      "./ThList": "./dist/ThList.js",
-      "./ThumbsDown": "./dist/ThumbsDown.js",
-      "./ThumbsUp": "./dist/ThumbsUp.js",
-      "./Tiers": "./dist/Tiers.js",
-      "./Timeline": "./dist/Timeline.js",
-      "./ToggleArrowRight": "./dist/ToggleArrowRight.js",
-      "./Token": "./dist/Token.js",
-      "./Transfer": "./dist/Transfer.js",
-      "./Translate": "./dist/Translate.js",
-      "./Trash": "./dist/Trash.js",
-      "./TrendUpward": "./dist/TrendUpward.js",
-      "./TriangleOutline": "./dist/TriangleOutline.js",
-      "./Trolley": "./dist/Trolley.js",
-      "./Truncate": "./dist/Truncate.js",
-      "./Twitter": "./dist/Twitter.js",
-      "./Ulist": "./dist/Ulist.js",
-      "./Unarchive": "./dist/Unarchive.js",
-      "./Underline": "./dist/Underline.js",
-      "./Undo": "./dist/Undo.js",
-      "./Unknown": "./dist/Unknown.js",
-      "./Unlink": "./dist/Unlink.js",
-      "./Unlock": "./dist/Unlock.js",
-      "./Unpublish": "./dist/Unpublish.js",
-      "./Upload": "./dist/Upload.js",
-      "./User": "./dist/User.js",
-      "./Users": "./dist/Users.js",
-      "./Versions": "./dist/Versions.js",
-      "./Video": "./dist/Video.js",
-      "./WarningFilled": "./dist/WarningFilled.js",
-      "./WarningOutline": "./dist/WarningOutline.js",
-      "./Wrench": "./dist/Wrench.js",
+      ".": {
+        "types": "./dist/index.d.ts",
+        "react-server": "./dist/index.react-server.js",
+        "default": "./dist/index.js"
+      },
+      "./AccessDenied": {
+        "types": "./dist/AccessDenied.d.ts",
+        "react-server": "./dist/AccessDenied.react-server.js",
+        "default": "./dist/AccessDenied.js"
+      },
+      "./Activity": {
+        "types": "./dist/Activity.d.ts",
+        "react-server": "./dist/Activity.react-server.js",
+        "default": "./dist/Activity.js"
+      },
+      "./Add": {
+        "types": "./dist/Add.d.ts",
+        "react-server": "./dist/Add.react-server.js",
+        "default": "./dist/Add.js"
+      },
+      "./AddCircle": {
+        "types": "./dist/AddCircle.d.ts",
+        "react-server": "./dist/AddCircle.react-server.js",
+        "default": "./dist/AddCircle.js"
+      },
+      "./AddComment": {
+        "types": "./dist/AddComment.d.ts",
+        "react-server": "./dist/AddComment.react-server.js",
+        "default": "./dist/AddComment.js"
+      },
+      "./AddDocument": {
+        "types": "./dist/AddDocument.d.ts",
+        "react-server": "./dist/AddDocument.react-server.js",
+        "default": "./dist/AddDocument.js"
+      },
+      "./AddUser": {
+        "types": "./dist/AddUser.d.ts",
+        "react-server": "./dist/AddUser.react-server.js",
+        "default": "./dist/AddUser.js"
+      },
+      "./Api": {
+        "types": "./dist/Api.d.ts",
+        "react-server": "./dist/Api.react-server.js",
+        "default": "./dist/Api.js"
+      },
+      "./Archive": {
+        "types": "./dist/Archive.d.ts",
+        "react-server": "./dist/Archive.react-server.js",
+        "default": "./dist/Archive.js"
+      },
+      "./ArrowDown": {
+        "types": "./dist/ArrowDown.d.ts",
+        "react-server": "./dist/ArrowDown.react-server.js",
+        "default": "./dist/ArrowDown.js"
+      },
+      "./ArrowLeft": {
+        "types": "./dist/ArrowLeft.d.ts",
+        "react-server": "./dist/ArrowLeft.react-server.js",
+        "default": "./dist/ArrowLeft.js"
+      },
+      "./ArrowRight": {
+        "types": "./dist/ArrowRight.d.ts",
+        "react-server": "./dist/ArrowRight.react-server.js",
+        "default": "./dist/ArrowRight.js"
+      },
+      "./ArrowTopRight": {
+        "types": "./dist/ArrowTopRight.d.ts",
+        "react-server": "./dist/ArrowTopRight.react-server.js",
+        "default": "./dist/ArrowTopRight.js"
+      },
+      "./ArrowUp": {
+        "types": "./dist/ArrowUp.d.ts",
+        "react-server": "./dist/ArrowUp.react-server.js",
+        "default": "./dist/ArrowUp.js"
+      },
+      "./Asterisk": {
+        "types": "./dist/Asterisk.d.ts",
+        "react-server": "./dist/Asterisk.react-server.js",
+        "default": "./dist/Asterisk.js"
+      },
+      "./BarChart": {
+        "types": "./dist/BarChart.d.ts",
+        "react-server": "./dist/BarChart.react-server.js",
+        "default": "./dist/BarChart.js"
+      },
+      "./Basket": {
+        "types": "./dist/Basket.d.ts",
+        "react-server": "./dist/Basket.react-server.js",
+        "default": "./dist/Basket.js"
+      },
+      "./Bell": {
+        "types": "./dist/Bell.d.ts",
+        "react-server": "./dist/Bell.react-server.js",
+        "default": "./dist/Bell.js"
+      },
+      "./Bill": {
+        "types": "./dist/Bill.d.ts",
+        "react-server": "./dist/Bill.react-server.js",
+        "default": "./dist/Bill.js"
+      },
+      "./BinaryDocument": {
+        "types": "./dist/BinaryDocument.d.ts",
+        "react-server": "./dist/BinaryDocument.react-server.js",
+        "default": "./dist/BinaryDocument.js"
+      },
+      "./BlockContent": {
+        "types": "./dist/BlockContent.d.ts",
+        "react-server": "./dist/BlockContent.react-server.js",
+        "default": "./dist/BlockContent.js"
+      },
+      "./BlockElement": {
+        "types": "./dist/BlockElement.d.ts",
+        "react-server": "./dist/BlockElement.react-server.js",
+        "default": "./dist/BlockElement.js"
+      },
+      "./Blockquote": {
+        "types": "./dist/Blockquote.d.ts",
+        "react-server": "./dist/Blockquote.react-server.js",
+        "default": "./dist/Blockquote.js"
+      },
+      "./Bold": {
+        "types": "./dist/Bold.d.ts",
+        "react-server": "./dist/Bold.react-server.js",
+        "default": "./dist/Bold.js"
+      },
+      "./Bolt": {
+        "types": "./dist/Bolt.d.ts",
+        "react-server": "./dist/Bolt.react-server.js",
+        "default": "./dist/Bolt.js"
+      },
+      "./Book": {
+        "types": "./dist/Book.d.ts",
+        "react-server": "./dist/Book.react-server.js",
+        "default": "./dist/Book.js"
+      },
+      "./Bookmark": {
+        "types": "./dist/Bookmark.d.ts",
+        "react-server": "./dist/Bookmark.react-server.js",
+        "default": "./dist/Bookmark.js"
+      },
+      "./BookmarkFilled": {
+        "types": "./dist/BookmarkFilled.d.ts",
+        "react-server": "./dist/BookmarkFilled.react-server.js",
+        "default": "./dist/BookmarkFilled.js"
+      },
+      "./Bottle": {
+        "types": "./dist/Bottle.d.ts",
+        "react-server": "./dist/Bottle.react-server.js",
+        "default": "./dist/Bottle.js"
+      },
+      "./Bug": {
+        "types": "./dist/Bug.d.ts",
+        "react-server": "./dist/Bug.react-server.js",
+        "default": "./dist/Bug.js"
+      },
+      "./BulbFilled": {
+        "types": "./dist/BulbFilled.d.ts",
+        "react-server": "./dist/BulbFilled.react-server.js",
+        "default": "./dist/BulbFilled.js"
+      },
+      "./BulbOutline": {
+        "types": "./dist/BulbOutline.d.ts",
+        "react-server": "./dist/BulbOutline.react-server.js",
+        "default": "./dist/BulbOutline.js"
+      },
+      "./Calendar": {
+        "types": "./dist/Calendar.d.ts",
+        "react-server": "./dist/Calendar.react-server.js",
+        "default": "./dist/Calendar.js"
+      },
+      "./Case": {
+        "types": "./dist/Case.d.ts",
+        "react-server": "./dist/Case.react-server.js",
+        "default": "./dist/Case.js"
+      },
+      "./ChartUpward": {
+        "types": "./dist/ChartUpward.d.ts",
+        "react-server": "./dist/ChartUpward.react-server.js",
+        "default": "./dist/ChartUpward.js"
+      },
+      "./Checkmark": {
+        "types": "./dist/Checkmark.d.ts",
+        "react-server": "./dist/Checkmark.react-server.js",
+        "default": "./dist/Checkmark.js"
+      },
+      "./CheckmarkCircle": {
+        "types": "./dist/CheckmarkCircle.d.ts",
+        "react-server": "./dist/CheckmarkCircle.react-server.js",
+        "default": "./dist/CheckmarkCircle.js"
+      },
+      "./ChevronDown": {
+        "types": "./dist/ChevronDown.d.ts",
+        "react-server": "./dist/ChevronDown.react-server.js",
+        "default": "./dist/ChevronDown.js"
+      },
+      "./ChevronLeft": {
+        "types": "./dist/ChevronLeft.d.ts",
+        "react-server": "./dist/ChevronLeft.react-server.js",
+        "default": "./dist/ChevronLeft.js"
+      },
+      "./ChevronRight": {
+        "types": "./dist/ChevronRight.d.ts",
+        "react-server": "./dist/ChevronRight.react-server.js",
+        "default": "./dist/ChevronRight.js"
+      },
+      "./ChevronUp": {
+        "types": "./dist/ChevronUp.d.ts",
+        "react-server": "./dist/ChevronUp.react-server.js",
+        "default": "./dist/ChevronUp.js"
+      },
+      "./Circle": {
+        "types": "./dist/Circle.d.ts",
+        "react-server": "./dist/Circle.react-server.js",
+        "default": "./dist/Circle.js"
+      },
+      "./Clipboard": {
+        "types": "./dist/Clipboard.d.ts",
+        "react-server": "./dist/Clipboard.react-server.js",
+        "default": "./dist/Clipboard.js"
+      },
+      "./ClipboardImage": {
+        "types": "./dist/ClipboardImage.d.ts",
+        "react-server": "./dist/ClipboardImage.react-server.js",
+        "default": "./dist/ClipboardImage.js"
+      },
+      "./Clock": {
+        "types": "./dist/Clock.d.ts",
+        "react-server": "./dist/Clock.react-server.js",
+        "default": "./dist/Clock.js"
+      },
+      "./Close": {
+        "types": "./dist/Close.d.ts",
+        "react-server": "./dist/Close.react-server.js",
+        "default": "./dist/Close.js"
+      },
+      "./CloseCircle": {
+        "types": "./dist/CloseCircle.d.ts",
+        "react-server": "./dist/CloseCircle.react-server.js",
+        "default": "./dist/CloseCircle.js"
+      },
+      "./Code": {
+        "types": "./dist/Code.d.ts",
+        "react-server": "./dist/Code.react-server.js",
+        "default": "./dist/Code.js"
+      },
+      "./CodeBlock": {
+        "types": "./dist/CodeBlock.d.ts",
+        "react-server": "./dist/CodeBlock.react-server.js",
+        "default": "./dist/CodeBlock.js"
+      },
+      "./Cog": {
+        "types": "./dist/Cog.d.ts",
+        "react-server": "./dist/Cog.react-server.js",
+        "default": "./dist/Cog.js"
+      },
+      "./Collapse": {
+        "types": "./dist/Collapse.d.ts",
+        "react-server": "./dist/Collapse.react-server.js",
+        "default": "./dist/Collapse.js"
+      },
+      "./ColorWheel": {
+        "types": "./dist/ColorWheel.d.ts",
+        "react-server": "./dist/ColorWheel.react-server.js",
+        "default": "./dist/ColorWheel.js"
+      },
+      "./Comment": {
+        "types": "./dist/Comment.d.ts",
+        "react-server": "./dist/Comment.react-server.js",
+        "default": "./dist/Comment.js"
+      },
+      "./Component": {
+        "types": "./dist/Component.d.ts",
+        "react-server": "./dist/Component.react-server.js",
+        "default": "./dist/Component.js"
+      },
+      "./Compose": {
+        "types": "./dist/Compose.d.ts",
+        "react-server": "./dist/Compose.react-server.js",
+        "default": "./dist/Compose.js"
+      },
+      "./ComposeSparkles": {
+        "types": "./dist/ComposeSparkles.d.ts",
+        "react-server": "./dist/ComposeSparkles.react-server.js",
+        "default": "./dist/ComposeSparkles.js"
+      },
+      "./Confetti": {
+        "types": "./dist/Confetti.d.ts",
+        "react-server": "./dist/Confetti.react-server.js",
+        "default": "./dist/Confetti.js"
+      },
+      "./Controls": {
+        "types": "./dist/Controls.d.ts",
+        "react-server": "./dist/Controls.react-server.js",
+        "default": "./dist/Controls.js"
+      },
+      "./Copy": {
+        "types": "./dist/Copy.d.ts",
+        "react-server": "./dist/Copy.react-server.js",
+        "default": "./dist/Copy.js"
+      },
+      "./CreditCard": {
+        "types": "./dist/CreditCard.d.ts",
+        "react-server": "./dist/CreditCard.react-server.js",
+        "default": "./dist/CreditCard.js"
+      },
+      "./Crop": {
+        "types": "./dist/Crop.d.ts",
+        "react-server": "./dist/Crop.react-server.js",
+        "default": "./dist/Crop.js"
+      },
+      "./Cube": {
+        "types": "./dist/Cube.d.ts",
+        "react-server": "./dist/Cube.react-server.js",
+        "default": "./dist/Cube.js"
+      },
+      "./Dashboard": {
+        "types": "./dist/Dashboard.d.ts",
+        "react-server": "./dist/Dashboard.react-server.js",
+        "default": "./dist/Dashboard.js"
+      },
+      "./Database": {
+        "types": "./dist/Database.d.ts",
+        "react-server": "./dist/Database.react-server.js",
+        "default": "./dist/Database.js"
+      },
+      "./Desktop": {
+        "types": "./dist/Desktop.d.ts",
+        "react-server": "./dist/Desktop.react-server.js",
+        "default": "./dist/Desktop.js"
+      },
+      "./Diamond": {
+        "types": "./dist/Diamond.d.ts",
+        "react-server": "./dist/Diamond.react-server.js",
+        "default": "./dist/Diamond.js"
+      },
+      "./Document": {
+        "types": "./dist/Document.d.ts",
+        "react-server": "./dist/Document.react-server.js",
+        "default": "./dist/Document.js"
+      },
+      "./DocumentPdf": {
+        "types": "./dist/DocumentPdf.d.ts",
+        "react-server": "./dist/DocumentPdf.react-server.js",
+        "default": "./dist/DocumentPdf.js"
+      },
+      "./DocumentRemove": {
+        "types": "./dist/DocumentRemove.d.ts",
+        "react-server": "./dist/DocumentRemove.react-server.js",
+        "default": "./dist/DocumentRemove.js"
+      },
+      "./Documents": {
+        "types": "./dist/Documents.d.ts",
+        "react-server": "./dist/Documents.react-server.js",
+        "default": "./dist/Documents.js"
+      },
+      "./DocumentSheet": {
+        "types": "./dist/DocumentSheet.d.ts",
+        "react-server": "./dist/DocumentSheet.react-server.js",
+        "default": "./dist/DocumentSheet.js"
+      },
+      "./DocumentText": {
+        "types": "./dist/DocumentText.d.ts",
+        "react-server": "./dist/DocumentText.react-server.js",
+        "default": "./dist/DocumentText.js"
+      },
+      "./DocumentVideo": {
+        "types": "./dist/DocumentVideo.d.ts",
+        "react-server": "./dist/DocumentVideo.react-server.js",
+        "default": "./dist/DocumentVideo.js"
+      },
+      "./DocumentWord": {
+        "types": "./dist/DocumentWord.d.ts",
+        "react-server": "./dist/DocumentWord.react-server.js",
+        "default": "./dist/DocumentWord.js"
+      },
+      "./DocumentZip": {
+        "types": "./dist/DocumentZip.d.ts",
+        "react-server": "./dist/DocumentZip.react-server.js",
+        "default": "./dist/DocumentZip.js"
+      },
+      "./Dot": {
+        "types": "./dist/Dot.d.ts",
+        "react-server": "./dist/Dot.react-server.js",
+        "default": "./dist/Dot.js"
+      },
+      "./DoubleChevronDown": {
+        "types": "./dist/DoubleChevronDown.d.ts",
+        "react-server": "./dist/DoubleChevronDown.react-server.js",
+        "default": "./dist/DoubleChevronDown.js"
+      },
+      "./DoubleChevronLeft": {
+        "types": "./dist/DoubleChevronLeft.d.ts",
+        "react-server": "./dist/DoubleChevronLeft.react-server.js",
+        "default": "./dist/DoubleChevronLeft.js"
+      },
+      "./DoubleChevronRight": {
+        "types": "./dist/DoubleChevronRight.d.ts",
+        "react-server": "./dist/DoubleChevronRight.react-server.js",
+        "default": "./dist/DoubleChevronRight.js"
+      },
+      "./DoubleChevronUp": {
+        "types": "./dist/DoubleChevronUp.d.ts",
+        "react-server": "./dist/DoubleChevronUp.react-server.js",
+        "default": "./dist/DoubleChevronUp.js"
+      },
+      "./DoubleQuote": {
+        "types": "./dist/DoubleQuote.d.ts",
+        "react-server": "./dist/DoubleQuote.react-server.js",
+        "default": "./dist/DoubleQuote.js"
+      },
+      "./Download": {
+        "types": "./dist/Download.d.ts",
+        "react-server": "./dist/Download.react-server.js",
+        "default": "./dist/Download.js"
+      },
+      "./DragHandle": {
+        "types": "./dist/DragHandle.d.ts",
+        "react-server": "./dist/DragHandle.react-server.js",
+        "default": "./dist/DragHandle.js"
+      },
+      "./Drop": {
+        "types": "./dist/Drop.d.ts",
+        "react-server": "./dist/Drop.react-server.js",
+        "default": "./dist/Drop.js"
+      },
+      "./EarthAmericas": {
+        "types": "./dist/EarthAmericas.d.ts",
+        "react-server": "./dist/EarthAmericas.react-server.js",
+        "default": "./dist/EarthAmericas.js"
+      },
+      "./EarthGlobe": {
+        "types": "./dist/EarthGlobe.d.ts",
+        "react-server": "./dist/EarthGlobe.react-server.js",
+        "default": "./dist/EarthGlobe.js"
+      },
+      "./Edit": {
+        "types": "./dist/Edit.d.ts",
+        "react-server": "./dist/Edit.react-server.js",
+        "default": "./dist/Edit.js"
+      },
+      "./EllipsisHorizontal": {
+        "types": "./dist/EllipsisHorizontal.d.ts",
+        "react-server": "./dist/EllipsisHorizontal.react-server.js",
+        "default": "./dist/EllipsisHorizontal.js"
+      },
+      "./EllipsisVertical": {
+        "types": "./dist/EllipsisVertical.d.ts",
+        "react-server": "./dist/EllipsisVertical.react-server.js",
+        "default": "./dist/EllipsisVertical.js"
+      },
+      "./Empty": {
+        "types": "./dist/Empty.d.ts",
+        "react-server": "./dist/Empty.react-server.js",
+        "default": "./dist/Empty.js"
+      },
+      "./Enter": {
+        "types": "./dist/Enter.d.ts",
+        "react-server": "./dist/Enter.react-server.js",
+        "default": "./dist/Enter.js"
+      },
+      "./EnterRight": {
+        "types": "./dist/EnterRight.d.ts",
+        "react-server": "./dist/EnterRight.react-server.js",
+        "default": "./dist/EnterRight.js"
+      },
+      "./Envelope": {
+        "types": "./dist/Envelope.d.ts",
+        "react-server": "./dist/Envelope.react-server.js",
+        "default": "./dist/Envelope.js"
+      },
+      "./Equal": {
+        "types": "./dist/Equal.d.ts",
+        "react-server": "./dist/Equal.react-server.js",
+        "default": "./dist/Equal.js"
+      },
+      "./ErrorFilled": {
+        "types": "./dist/ErrorFilled.d.ts",
+        "react-server": "./dist/ErrorFilled.react-server.js",
+        "default": "./dist/ErrorFilled.js"
+      },
+      "./ErrorOutline": {
+        "types": "./dist/ErrorOutline.d.ts",
+        "react-server": "./dist/ErrorOutline.react-server.js",
+        "default": "./dist/ErrorOutline.js"
+      },
+      "./ErrorScreen": {
+        "types": "./dist/ErrorScreen.d.ts",
+        "react-server": "./dist/ErrorScreen.react-server.js",
+        "default": "./dist/ErrorScreen.js"
+      },
+      "./Expand": {
+        "types": "./dist/Expand.d.ts",
+        "react-server": "./dist/Expand.react-server.js",
+        "default": "./dist/Expand.js"
+      },
+      "./EyeClosed": {
+        "types": "./dist/EyeClosed.d.ts",
+        "react-server": "./dist/EyeClosed.react-server.js",
+        "default": "./dist/EyeClosed.js"
+      },
+      "./EyeOpen": {
+        "types": "./dist/EyeOpen.d.ts",
+        "react-server": "./dist/EyeOpen.react-server.js",
+        "default": "./dist/EyeOpen.js"
+      },
+      "./FaceHappy": {
+        "types": "./dist/FaceHappy.d.ts",
+        "react-server": "./dist/FaceHappy.react-server.js",
+        "default": "./dist/FaceHappy.js"
+      },
+      "./FaceIndifferent": {
+        "types": "./dist/FaceIndifferent.d.ts",
+        "react-server": "./dist/FaceIndifferent.react-server.js",
+        "default": "./dist/FaceIndifferent.js"
+      },
+      "./FaceSad": {
+        "types": "./dist/FaceSad.d.ts",
+        "react-server": "./dist/FaceSad.react-server.js",
+        "default": "./dist/FaceSad.js"
+      },
+      "./Feedback": {
+        "types": "./dist/Feedback.d.ts",
+        "react-server": "./dist/Feedback.react-server.js",
+        "default": "./dist/Feedback.js"
+      },
+      "./Filter": {
+        "types": "./dist/Filter.d.ts",
+        "react-server": "./dist/Filter.react-server.js",
+        "default": "./dist/Filter.js"
+      },
+      "./Folder": {
+        "types": "./dist/Folder.d.ts",
+        "react-server": "./dist/Folder.react-server.js",
+        "default": "./dist/Folder.js"
+      },
+      "./Generate": {
+        "types": "./dist/Generate.d.ts",
+        "react-server": "./dist/Generate.react-server.js",
+        "default": "./dist/Generate.js"
+      },
+      "./Github": {
+        "types": "./dist/Github.d.ts",
+        "react-server": "./dist/Github.react-server.js",
+        "default": "./dist/Github.js"
+      },
+      "./Groq": {
+        "types": "./dist/Groq.d.ts",
+        "react-server": "./dist/Groq.react-server.js",
+        "default": "./dist/Groq.js"
+      },
+      "./Hash": {
+        "types": "./dist/Hash.d.ts",
+        "react-server": "./dist/Hash.react-server.js",
+        "default": "./dist/Hash.js"
+      },
+      "./Heart": {
+        "types": "./dist/Heart.d.ts",
+        "react-server": "./dist/Heart.react-server.js",
+        "default": "./dist/Heart.js"
+      },
+      "./HeartFilled": {
+        "types": "./dist/HeartFilled.d.ts",
+        "react-server": "./dist/HeartFilled.react-server.js",
+        "default": "./dist/HeartFilled.js"
+      },
+      "./HelpCircle": {
+        "types": "./dist/HelpCircle.d.ts",
+        "react-server": "./dist/HelpCircle.react-server.js",
+        "default": "./dist/HelpCircle.js"
+      },
+      "./Highlight": {
+        "types": "./dist/Highlight.d.ts",
+        "react-server": "./dist/Highlight.react-server.js",
+        "default": "./dist/Highlight.js"
+      },
+      "./Home": {
+        "types": "./dist/Home.d.ts",
+        "react-server": "./dist/Home.react-server.js",
+        "default": "./dist/Home.js"
+      },
+      "./IceCream": {
+        "types": "./dist/IceCream.d.ts",
+        "react-server": "./dist/IceCream.react-server.js",
+        "default": "./dist/IceCream.js"
+      },
+      "./Image": {
+        "types": "./dist/Image.d.ts",
+        "react-server": "./dist/Image.react-server.js",
+        "default": "./dist/Image.js"
+      },
+      "./ImageRemove": {
+        "types": "./dist/ImageRemove.d.ts",
+        "react-server": "./dist/ImageRemove.react-server.js",
+        "default": "./dist/ImageRemove.js"
+      },
+      "./Images": {
+        "types": "./dist/Images.d.ts",
+        "react-server": "./dist/Images.react-server.js",
+        "default": "./dist/Images.js"
+      },
+      "./Inbox": {
+        "types": "./dist/Inbox.d.ts",
+        "react-server": "./dist/Inbox.react-server.js",
+        "default": "./dist/Inbox.js"
+      },
+      "./InfoFilled": {
+        "types": "./dist/InfoFilled.d.ts",
+        "react-server": "./dist/InfoFilled.react-server.js",
+        "default": "./dist/InfoFilled.js"
+      },
+      "./InfoOutline": {
+        "types": "./dist/InfoOutline.d.ts",
+        "react-server": "./dist/InfoOutline.react-server.js",
+        "default": "./dist/InfoOutline.js"
+      },
+      "./Inline": {
+        "types": "./dist/Inline.d.ts",
+        "react-server": "./dist/Inline.react-server.js",
+        "default": "./dist/Inline.js"
+      },
+      "./InlineElement": {
+        "types": "./dist/InlineElement.d.ts",
+        "react-server": "./dist/InlineElement.react-server.js",
+        "default": "./dist/InlineElement.js"
+      },
+      "./InsertAbove": {
+        "types": "./dist/InsertAbove.d.ts",
+        "react-server": "./dist/InsertAbove.react-server.js",
+        "default": "./dist/InsertAbove.js"
+      },
+      "./InsertBelow": {
+        "types": "./dist/InsertBelow.d.ts",
+        "react-server": "./dist/InsertBelow.react-server.js",
+        "default": "./dist/InsertBelow.js"
+      },
+      "./Italic": {
+        "types": "./dist/Italic.d.ts",
+        "react-server": "./dist/Italic.react-server.js",
+        "default": "./dist/Italic.js"
+      },
+      "./Joystick": {
+        "types": "./dist/Joystick.d.ts",
+        "react-server": "./dist/Joystick.react-server.js",
+        "default": "./dist/Joystick.js"
+      },
+      "./Json": {
+        "types": "./dist/Json.d.ts",
+        "react-server": "./dist/Json.react-server.js",
+        "default": "./dist/Json.js"
+      },
+      "./Launch": {
+        "types": "./dist/Launch.d.ts",
+        "react-server": "./dist/Launch.react-server.js",
+        "default": "./dist/Launch.js"
+      },
+      "./Leave": {
+        "types": "./dist/Leave.d.ts",
+        "react-server": "./dist/Leave.react-server.js",
+        "default": "./dist/Leave.js"
+      },
+      "./Lemon": {
+        "types": "./dist/Lemon.d.ts",
+        "react-server": "./dist/Lemon.react-server.js",
+        "default": "./dist/Lemon.js"
+      },
+      "./Link": {
+        "types": "./dist/Link.d.ts",
+        "react-server": "./dist/Link.react-server.js",
+        "default": "./dist/Link.js"
+      },
+      "./Linkedin": {
+        "types": "./dist/Linkedin.d.ts",
+        "react-server": "./dist/Linkedin.react-server.js",
+        "default": "./dist/Linkedin.js"
+      },
+      "./LinkRemoved": {
+        "types": "./dist/LinkRemoved.d.ts",
+        "react-server": "./dist/LinkRemoved.react-server.js",
+        "default": "./dist/LinkRemoved.js"
+      },
+      "./List": {
+        "types": "./dist/List.d.ts",
+        "react-server": "./dist/List.react-server.js",
+        "default": "./dist/List.js"
+      },
+      "./Lock": {
+        "types": "./dist/Lock.d.ts",
+        "react-server": "./dist/Lock.react-server.js",
+        "default": "./dist/Lock.js"
+      },
+      "./LogoJs": {
+        "types": "./dist/LogoJs.d.ts",
+        "react-server": "./dist/LogoJs.react-server.js",
+        "default": "./dist/LogoJs.js"
+      },
+      "./LogoTs": {
+        "types": "./dist/LogoTs.d.ts",
+        "react-server": "./dist/LogoTs.react-server.js",
+        "default": "./dist/LogoTs.js"
+      },
+      "./Marker": {
+        "types": "./dist/Marker.d.ts",
+        "react-server": "./dist/Marker.react-server.js",
+        "default": "./dist/Marker.js"
+      },
+      "./MarkerRemoved": {
+        "types": "./dist/MarkerRemoved.d.ts",
+        "react-server": "./dist/MarkerRemoved.react-server.js",
+        "default": "./dist/MarkerRemoved.js"
+      },
+      "./MasterDetail": {
+        "types": "./dist/MasterDetail.d.ts",
+        "react-server": "./dist/MasterDetail.react-server.js",
+        "default": "./dist/MasterDetail.js"
+      },
+      "./Menu": {
+        "types": "./dist/Menu.d.ts",
+        "react-server": "./dist/Menu.react-server.js",
+        "default": "./dist/Menu.js"
+      },
+      "./Microphone": {
+        "types": "./dist/Microphone.d.ts",
+        "react-server": "./dist/Microphone.react-server.js",
+        "default": "./dist/Microphone.js"
+      },
+      "./MicrophoneSlash": {
+        "types": "./dist/MicrophoneSlash.d.ts",
+        "react-server": "./dist/MicrophoneSlash.react-server.js",
+        "default": "./dist/MicrophoneSlash.js"
+      },
+      "./MobileDevice": {
+        "types": "./dist/MobileDevice.d.ts",
+        "react-server": "./dist/MobileDevice.react-server.js",
+        "default": "./dist/MobileDevice.js"
+      },
+      "./Moon": {
+        "types": "./dist/Moon.d.ts",
+        "react-server": "./dist/Moon.react-server.js",
+        "default": "./dist/Moon.js"
+      },
+      "./Number": {
+        "types": "./dist/Number.d.ts",
+        "react-server": "./dist/Number.react-server.js",
+        "default": "./dist/Number.js"
+      },
+      "./OkHand": {
+        "types": "./dist/OkHand.d.ts",
+        "react-server": "./dist/OkHand.react-server.js",
+        "default": "./dist/OkHand.js"
+      },
+      "./Olist": {
+        "types": "./dist/Olist.d.ts",
+        "react-server": "./dist/Olist.react-server.js",
+        "default": "./dist/Olist.js"
+      },
+      "./Overage": {
+        "types": "./dist/Overage.d.ts",
+        "react-server": "./dist/Overage.react-server.js",
+        "default": "./dist/Overage.js"
+      },
+      "./Package": {
+        "types": "./dist/Package.d.ts",
+        "react-server": "./dist/Package.react-server.js",
+        "default": "./dist/Package.js"
+      },
+      "./PanelLeft": {
+        "types": "./dist/PanelLeft.d.ts",
+        "react-server": "./dist/PanelLeft.react-server.js",
+        "default": "./dist/PanelLeft.js"
+      },
+      "./PanelRight": {
+        "types": "./dist/PanelRight.d.ts",
+        "react-server": "./dist/PanelRight.react-server.js",
+        "default": "./dist/PanelRight.js"
+      },
+      "./Pause": {
+        "types": "./dist/Pause.d.ts",
+        "react-server": "./dist/Pause.react-server.js",
+        "default": "./dist/Pause.js"
+      },
+      "./Pin": {
+        "types": "./dist/Pin.d.ts",
+        "react-server": "./dist/Pin.react-server.js",
+        "default": "./dist/Pin.js"
+      },
+      "./PinFilled": {
+        "types": "./dist/PinFilled.d.ts",
+        "react-server": "./dist/PinFilled.react-server.js",
+        "default": "./dist/PinFilled.js"
+      },
+      "./PinRemoved": {
+        "types": "./dist/PinRemoved.d.ts",
+        "react-server": "./dist/PinRemoved.react-server.js",
+        "default": "./dist/PinRemoved.js"
+      },
+      "./Play": {
+        "types": "./dist/Play.d.ts",
+        "react-server": "./dist/Play.react-server.js",
+        "default": "./dist/Play.js"
+      },
+      "./Plug": {
+        "types": "./dist/Plug.d.ts",
+        "react-server": "./dist/Plug.react-server.js",
+        "default": "./dist/Plug.js"
+      },
+      "./Presentation": {
+        "types": "./dist/Presentation.d.ts",
+        "react-server": "./dist/Presentation.react-server.js",
+        "default": "./dist/Presentation.js"
+      },
+      "./Progress50": {
+        "types": "./dist/Progress50.d.ts",
+        "react-server": "./dist/Progress50.react-server.js",
+        "default": "./dist/Progress50.js"
+      },
+      "./Progress75": {
+        "types": "./dist/Progress75.d.ts",
+        "react-server": "./dist/Progress75.react-server.js",
+        "default": "./dist/Progress75.js"
+      },
+      "./Projects": {
+        "types": "./dist/Projects.d.ts",
+        "react-server": "./dist/Projects.react-server.js",
+        "default": "./dist/Projects.js"
+      },
+      "./Publish": {
+        "types": "./dist/Publish.d.ts",
+        "react-server": "./dist/Publish.react-server.js",
+        "default": "./dist/Publish.js"
+      },
+      "./ReadOnly": {
+        "types": "./dist/ReadOnly.d.ts",
+        "react-server": "./dist/ReadOnly.react-server.js",
+        "default": "./dist/ReadOnly.js"
+      },
+      "./Redo": {
+        "types": "./dist/Redo.d.ts",
+        "react-server": "./dist/Redo.react-server.js",
+        "default": "./dist/Redo.js"
+      },
+      "./Refresh": {
+        "types": "./dist/Refresh.d.ts",
+        "react-server": "./dist/Refresh.react-server.js",
+        "default": "./dist/Refresh.js"
+      },
+      "./Remove": {
+        "types": "./dist/Remove.d.ts",
+        "react-server": "./dist/Remove.react-server.js",
+        "default": "./dist/Remove.js"
+      },
+      "./RemoveCircle": {
+        "types": "./dist/RemoveCircle.d.ts",
+        "react-server": "./dist/RemoveCircle.react-server.js",
+        "default": "./dist/RemoveCircle.js"
+      },
+      "./Reset": {
+        "types": "./dist/Reset.d.ts",
+        "react-server": "./dist/Reset.react-server.js",
+        "default": "./dist/Reset.js"
+      },
+      "./Restore": {
+        "types": "./dist/Restore.d.ts",
+        "react-server": "./dist/Restore.react-server.js",
+        "default": "./dist/Restore.js"
+      },
+      "./Retrieve": {
+        "types": "./dist/Retrieve.d.ts",
+        "react-server": "./dist/Retrieve.react-server.js",
+        "default": "./dist/Retrieve.js"
+      },
+      "./Retry": {
+        "types": "./dist/Retry.d.ts",
+        "react-server": "./dist/Retry.react-server.js",
+        "default": "./dist/Retry.js"
+      },
+      "./Revert": {
+        "types": "./dist/Revert.d.ts",
+        "react-server": "./dist/Revert.react-server.js",
+        "default": "./dist/Revert.js"
+      },
+      "./RhombusAdd": {
+        "types": "./dist/RhombusAdd.d.ts",
+        "react-server": "./dist/RhombusAdd.react-server.js",
+        "default": "./dist/RhombusAdd.js"
+      },
+      "./RhombusFilled": {
+        "types": "./dist/RhombusFilled.d.ts",
+        "react-server": "./dist/RhombusFilled.react-server.js",
+        "default": "./dist/RhombusFilled.js"
+      },
+      "./RhombusOutline": {
+        "types": "./dist/RhombusOutline.d.ts",
+        "react-server": "./dist/RhombusOutline.react-server.js",
+        "default": "./dist/RhombusOutline.js"
+      },
+      "./Robot": {
+        "types": "./dist/Robot.d.ts",
+        "react-server": "./dist/Robot.react-server.js",
+        "default": "./dist/Robot.js"
+      },
+      "./Rocket": {
+        "types": "./dist/Rocket.d.ts",
+        "react-server": "./dist/Rocket.react-server.js",
+        "default": "./dist/Rocket.js"
+      },
+      "./Schema": {
+        "types": "./dist/Schema.d.ts",
+        "react-server": "./dist/Schema.react-server.js",
+        "default": "./dist/Schema.js"
+      },
+      "./Search": {
+        "types": "./dist/Search.d.ts",
+        "react-server": "./dist/Search.react-server.js",
+        "default": "./dist/Search.js"
+      },
+      "./Select": {
+        "types": "./dist/Select.d.ts",
+        "react-server": "./dist/Select.react-server.js",
+        "default": "./dist/Select.js"
+      },
+      "./Share": {
+        "types": "./dist/Share.d.ts",
+        "react-server": "./dist/Share.react-server.js",
+        "default": "./dist/Share.js"
+      },
+      "./Sort": {
+        "types": "./dist/Sort.d.ts",
+        "react-server": "./dist/Sort.react-server.js",
+        "default": "./dist/Sort.js"
+      },
+      "./Sparkle": {
+        "types": "./dist/Sparkle.d.ts",
+        "react-server": "./dist/Sparkle.react-server.js",
+        "default": "./dist/Sparkle.js"
+      },
+      "./Sparkles": {
+        "types": "./dist/Sparkles.d.ts",
+        "react-server": "./dist/Sparkles.react-server.js",
+        "default": "./dist/Sparkles.js"
+      },
+      "./Spinner": {
+        "types": "./dist/Spinner.d.ts",
+        "react-server": "./dist/Spinner.react-server.js",
+        "default": "./dist/Spinner.js"
+      },
+      "./SplitHorizontal": {
+        "types": "./dist/SplitHorizontal.d.ts",
+        "react-server": "./dist/SplitHorizontal.react-server.js",
+        "default": "./dist/SplitHorizontal.js"
+      },
+      "./SplitVertical": {
+        "types": "./dist/SplitVertical.d.ts",
+        "react-server": "./dist/SplitVertical.react-server.js",
+        "default": "./dist/SplitVertical.js"
+      },
+      "./Square": {
+        "types": "./dist/Square.d.ts",
+        "react-server": "./dist/Square.react-server.js",
+        "default": "./dist/Square.js"
+      },
+      "./Stack": {
+        "types": "./dist/Stack.d.ts",
+        "react-server": "./dist/Stack.react-server.js",
+        "default": "./dist/Stack.js"
+      },
+      "./StackCompact": {
+        "types": "./dist/StackCompact.d.ts",
+        "react-server": "./dist/StackCompact.react-server.js",
+        "default": "./dist/StackCompact.js"
+      },
+      "./Star": {
+        "types": "./dist/Star.d.ts",
+        "react-server": "./dist/Star.react-server.js",
+        "default": "./dist/Star.js"
+      },
+      "./StarFilled": {
+        "types": "./dist/StarFilled.d.ts",
+        "react-server": "./dist/StarFilled.react-server.js",
+        "default": "./dist/StarFilled.js"
+      },
+      "./Stop": {
+        "types": "./dist/Stop.d.ts",
+        "react-server": "./dist/Stop.react-server.js",
+        "default": "./dist/Stop.js"
+      },
+      "./Strikethrough": {
+        "types": "./dist/Strikethrough.d.ts",
+        "react-server": "./dist/Strikethrough.react-server.js",
+        "default": "./dist/Strikethrough.js"
+      },
+      "./String": {
+        "types": "./dist/String.d.ts",
+        "react-server": "./dist/String.react-server.js",
+        "default": "./dist/String.js"
+      },
+      "./Sun": {
+        "types": "./dist/Sun.d.ts",
+        "react-server": "./dist/Sun.react-server.js",
+        "default": "./dist/Sun.js"
+      },
+      "./Sync": {
+        "types": "./dist/Sync.d.ts",
+        "react-server": "./dist/Sync.react-server.js",
+        "default": "./dist/Sync.js"
+      },
+      "./TabletDevice": {
+        "types": "./dist/TabletDevice.d.ts",
+        "react-server": "./dist/TabletDevice.react-server.js",
+        "default": "./dist/TabletDevice.js"
+      },
+      "./Tag": {
+        "types": "./dist/Tag.d.ts",
+        "react-server": "./dist/Tag.react-server.js",
+        "default": "./dist/Tag.js"
+      },
+      "./Tags": {
+        "types": "./dist/Tags.d.ts",
+        "react-server": "./dist/Tags.react-server.js",
+        "default": "./dist/Tags.js"
+      },
+      "./Target": {
+        "types": "./dist/Target.d.ts",
+        "react-server": "./dist/Target.react-server.js",
+        "default": "./dist/Target.js"
+      },
+      "./Task": {
+        "types": "./dist/Task.d.ts",
+        "react-server": "./dist/Task.react-server.js",
+        "default": "./dist/Task.js"
+      },
+      "./Terminal": {
+        "types": "./dist/Terminal.d.ts",
+        "react-server": "./dist/Terminal.react-server.js",
+        "default": "./dist/Terminal.js"
+      },
+      "./Text": {
+        "types": "./dist/Text.d.ts",
+        "react-server": "./dist/Text.react-server.js",
+        "default": "./dist/Text.js"
+      },
+      "./ThLarge": {
+        "types": "./dist/ThLarge.d.ts",
+        "react-server": "./dist/ThLarge.react-server.js",
+        "default": "./dist/ThLarge.js"
+      },
+      "./ThList": {
+        "types": "./dist/ThList.d.ts",
+        "react-server": "./dist/ThList.react-server.js",
+        "default": "./dist/ThList.js"
+      },
+      "./ThumbsDown": {
+        "types": "./dist/ThumbsDown.d.ts",
+        "react-server": "./dist/ThumbsDown.react-server.js",
+        "default": "./dist/ThumbsDown.js"
+      },
+      "./ThumbsUp": {
+        "types": "./dist/ThumbsUp.d.ts",
+        "react-server": "./dist/ThumbsUp.react-server.js",
+        "default": "./dist/ThumbsUp.js"
+      },
+      "./Tiers": {
+        "types": "./dist/Tiers.d.ts",
+        "react-server": "./dist/Tiers.react-server.js",
+        "default": "./dist/Tiers.js"
+      },
+      "./Timeline": {
+        "types": "./dist/Timeline.d.ts",
+        "react-server": "./dist/Timeline.react-server.js",
+        "default": "./dist/Timeline.js"
+      },
+      "./ToggleArrowRight": {
+        "types": "./dist/ToggleArrowRight.d.ts",
+        "react-server": "./dist/ToggleArrowRight.react-server.js",
+        "default": "./dist/ToggleArrowRight.js"
+      },
+      "./Token": {
+        "types": "./dist/Token.d.ts",
+        "react-server": "./dist/Token.react-server.js",
+        "default": "./dist/Token.js"
+      },
+      "./Transfer": {
+        "types": "./dist/Transfer.d.ts",
+        "react-server": "./dist/Transfer.react-server.js",
+        "default": "./dist/Transfer.js"
+      },
+      "./Translate": {
+        "types": "./dist/Translate.d.ts",
+        "react-server": "./dist/Translate.react-server.js",
+        "default": "./dist/Translate.js"
+      },
+      "./Trash": {
+        "types": "./dist/Trash.d.ts",
+        "react-server": "./dist/Trash.react-server.js",
+        "default": "./dist/Trash.js"
+      },
+      "./TrendUpward": {
+        "types": "./dist/TrendUpward.d.ts",
+        "react-server": "./dist/TrendUpward.react-server.js",
+        "default": "./dist/TrendUpward.js"
+      },
+      "./TriangleOutline": {
+        "types": "./dist/TriangleOutline.d.ts",
+        "react-server": "./dist/TriangleOutline.react-server.js",
+        "default": "./dist/TriangleOutline.js"
+      },
+      "./Trolley": {
+        "types": "./dist/Trolley.d.ts",
+        "react-server": "./dist/Trolley.react-server.js",
+        "default": "./dist/Trolley.js"
+      },
+      "./Truncate": {
+        "types": "./dist/Truncate.d.ts",
+        "react-server": "./dist/Truncate.react-server.js",
+        "default": "./dist/Truncate.js"
+      },
+      "./Twitter": {
+        "types": "./dist/Twitter.d.ts",
+        "react-server": "./dist/Twitter.react-server.js",
+        "default": "./dist/Twitter.js"
+      },
+      "./Ulist": {
+        "types": "./dist/Ulist.d.ts",
+        "react-server": "./dist/Ulist.react-server.js",
+        "default": "./dist/Ulist.js"
+      },
+      "./Unarchive": {
+        "types": "./dist/Unarchive.d.ts",
+        "react-server": "./dist/Unarchive.react-server.js",
+        "default": "./dist/Unarchive.js"
+      },
+      "./Underline": {
+        "types": "./dist/Underline.d.ts",
+        "react-server": "./dist/Underline.react-server.js",
+        "default": "./dist/Underline.js"
+      },
+      "./Undo": {
+        "types": "./dist/Undo.d.ts",
+        "react-server": "./dist/Undo.react-server.js",
+        "default": "./dist/Undo.js"
+      },
+      "./Unknown": {
+        "types": "./dist/Unknown.d.ts",
+        "react-server": "./dist/Unknown.react-server.js",
+        "default": "./dist/Unknown.js"
+      },
+      "./Unlink": {
+        "types": "./dist/Unlink.d.ts",
+        "react-server": "./dist/Unlink.react-server.js",
+        "default": "./dist/Unlink.js"
+      },
+      "./Unlock": {
+        "types": "./dist/Unlock.d.ts",
+        "react-server": "./dist/Unlock.react-server.js",
+        "default": "./dist/Unlock.js"
+      },
+      "./Unpublish": {
+        "types": "./dist/Unpublish.d.ts",
+        "react-server": "./dist/Unpublish.react-server.js",
+        "default": "./dist/Unpublish.js"
+      },
+      "./Upload": {
+        "types": "./dist/Upload.d.ts",
+        "react-server": "./dist/Upload.react-server.js",
+        "default": "./dist/Upload.js"
+      },
+      "./User": {
+        "types": "./dist/User.d.ts",
+        "react-server": "./dist/User.react-server.js",
+        "default": "./dist/User.js"
+      },
+      "./Users": {
+        "types": "./dist/Users.d.ts",
+        "react-server": "./dist/Users.react-server.js",
+        "default": "./dist/Users.js"
+      },
+      "./Versions": {
+        "types": "./dist/Versions.d.ts",
+        "react-server": "./dist/Versions.react-server.js",
+        "default": "./dist/Versions.js"
+      },
+      "./Video": {
+        "types": "./dist/Video.d.ts",
+        "react-server": "./dist/Video.react-server.js",
+        "default": "./dist/Video.js"
+      },
+      "./WarningFilled": {
+        "types": "./dist/WarningFilled.d.ts",
+        "react-server": "./dist/WarningFilled.react-server.js",
+        "default": "./dist/WarningFilled.js"
+      },
+      "./WarningOutline": {
+        "types": "./dist/WarningOutline.d.ts",
+        "react-server": "./dist/WarningOutline.react-server.js",
+        "default": "./dist/WarningOutline.js"
+      },
+      "./Wrench": {
+        "types": "./dist/Wrench.d.ts",
+        "react-server": "./dist/Wrench.react-server.js",
+        "default": "./dist/Wrench.js"
+      },
       "./package.json": "./package.json"
     }
   },
@@ -539,6 +1499,7 @@
     "globby": "^17.0.0",
     "jsdom": "^31.3.0",
     "mkdirp": "^3.0.1",
+    "oxc-transform-react": "catalog:",
     "oxfmt": "^0.84.0",
     "react": "catalog:",
     "react-dom": "catalog:",

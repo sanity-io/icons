@@ -40,6 +40,12 @@ Standard scripts live in the root `package.json` (`lint`, `test`, `build`,
   source for every tool (tsc, oxlint's type checker, vitest, vite, Storybook),
   so there are no tsconfig `paths` or vite aliases. The publishable `exports`
   (dist) live under `publishConfig` and are applied by `pnpm pack`/`publish`.
+- The build emits every entry twice. `dist/<name>.react-server.js` is for Server
+  Components: it goes through the React Compiler's SSR output, and
+  `packages/icons/tsdown.config.ts` unwraps `forwardRef` in it. The `default` build
+  keeps `forwardRef` and isn't compiled, because compiled client output needs
+  `react/compiler-runtime`, which React 18 doesn't have.
+  `packages/icons/test/build.test.ts` checks both builds.
 - The icon components are generated from the SVG sources in
   `packages/icons/export/`: `pnpm --filter @sanity/icons generate` (also run
   via `prebuild`) deletes and regenerates `src/exports/*`, `src/icons.ts` and
