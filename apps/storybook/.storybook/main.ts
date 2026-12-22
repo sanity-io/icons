@@ -4,6 +4,7 @@ import {mergeConfig} from 'vite'
 
 const config: StorybookConfig = {
   stories: ['../stories/**/*.stories.@(js|jsx|mjs|ts|tsx)'],
+  storySorts: [{order: ['catalog', 'components', '*']}],
   addons: [
     '@storybook/addon-a11y',
     '@storybook/addon-docs',

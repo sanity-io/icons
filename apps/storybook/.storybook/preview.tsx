@@ -27,11 +27,6 @@ const preview: Preview = {
       },
     },
     layout: 'fullscreen',
-    options: {
-      storySort: {
-        order: ['catalog', 'components', '*'],
-      },
-    },
   },
 }
 

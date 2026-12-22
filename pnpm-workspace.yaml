@@ -19,29 +19,29 @@ catalogMode: prefer
 # comes from npm. (See packageExtensions for vitest peer wiring across packages
 # that share different vitest versions.)
 catalog:
-  '@sanity/blueprints': ^0.39.0
+  '@sanity/blueprints': ^0.41.2
   '@sanity/client': ^8.18.0
-  '@sanity/functions': ^1.12.1
-  '@sanity/tsdown-config': ^0.35.5
-  '@sanity/ui': ^4.4.15
-  '@types/node': ^26.6.11
-  '@types/react': ^19.3.3
+  '@sanity/functions': ^1.13.0
+  '@sanity/tsdown-config': ^0.36.0
+  '@sanity/ui': ^4.4.16
+  '@types/node': ^26.6.12
+  '@types/react': ^19.3.4
   '@types/react-dom': ^19.3.0
   '@types/react-is': ^19.3.0
-  '@vitejs/plugin-react': ^6.3.1
-  oxc-transform-react: ^0.158.0
+  '@vitejs/plugin-react': ^6.4.0
+  oxc-transform-react: ^0.164.0
   react: ^19.3.1
   react-dom: ^19.3.1
   react-is: ^19.3.1
   react-refractor: ^4.0.0
   refractor: ^5.0.0
-  rimraf: ^5.0.5
-  sanity: ^6.27.0
+  rimraf: ^6.1.6
+  sanity: ^7.1.0
   styled-components: ^6.7.0
-  tsdown: ^0.23.8
-  typescript: 7.0.2
+  tsdown: ^0.23.11
+  typescript: 7.1.2
   unrun: ^0.3.1
-  vite: ^8.4.1
+  vite: ^8.4.5
   vitest: ^5.1.2
 
 allowBuilds:
@@ -83,47 +83,58 @@ minimumReleaseAgeExclude:
   - '@types/react-dom@19.3.0'
   - '@types/react-is@19.3.0'
   - scheduler@0.28.0
-  - '@oxfmt/binding-android-arm-eabi@0.82.0'
-  - '@oxfmt/binding-android-arm64@0.82.0'
-  - '@oxfmt/binding-darwin-arm64@0.82.0'
-  - '@oxfmt/binding-darwin-x64@0.82.0'
-  - '@oxfmt/binding-freebsd-x64@0.82.0'
-  - '@oxfmt/binding-linux-arm-gnueabihf@0.82.0'
-  - '@oxfmt/binding-linux-arm-musleabihf@0.82.0'
-  - '@oxfmt/binding-linux-arm64-gnu@0.82.0'
-  - '@oxfmt/binding-linux-arm64-musl@0.82.0'
-  - '@oxfmt/binding-linux-ppc64-gnu@0.82.0'
-  - '@oxfmt/binding-linux-riscv64-gnu@0.82.0'
-  - '@oxfmt/binding-linux-riscv64-musl@0.82.0'
-  - '@oxfmt/binding-linux-s390x-gnu@0.82.0'
-  - '@oxfmt/binding-linux-x64-gnu@0.82.0'
-  - '@oxfmt/binding-linux-x64-musl@0.82.0'
-  - '@oxfmt/binding-openharmony-arm64@0.82.0'
-  - '@oxfmt/binding-win32-arm64-msvc@0.82.0'
-  - '@oxfmt/binding-win32-ia32-msvc@0.82.0'
-  - '@oxfmt/binding-win32-x64-msvc@0.82.0'
-  - oxfmt@0.82.0
-  - '@oxlint/binding-android-arm-eabi@1.97.0'
-  - '@oxlint/binding-android-arm64@1.97.0'
-  - '@oxlint/binding-darwin-arm64@1.97.0'
-  - '@oxlint/binding-darwin-x64@1.97.0'
-  - '@oxlint/binding-freebsd-x64@1.97.0'
-  - '@oxlint/binding-linux-arm-gnueabihf@1.97.0'
-  - '@oxlint/binding-linux-arm-musleabihf@1.97.0'
-  - '@oxlint/binding-linux-arm64-gnu@1.97.0'
-  - '@oxlint/binding-linux-arm64-musl@1.97.0'
-  - '@oxlint/binding-linux-ppc64-gnu@1.97.0'
-  - '@oxlint/binding-linux-riscv64-gnu@1.97.0'
-  - '@oxlint/binding-linux-riscv64-musl@1.97.0'
-  - '@oxlint/binding-linux-s390x-gnu@1.97.0'
-  - '@oxlint/binding-linux-x64-gnu@1.97.0'
-  - '@oxlint/binding-linux-x64-musl@1.97.0'
-  - '@oxlint/binding-openharmony-arm64@1.97.0'
-  - '@oxlint/binding-win32-arm64-msvc@1.97.0'
-  - '@oxlint/binding-win32-ia32-msvc@1.97.0'
-  - '@oxlint/binding-win32-x64-msvc@1.97.0'
-  - oxlint@1.97.0
+  - '@oxfmt/binding-android-arm-eabi@0.84.0'
+  - '@oxfmt/binding-android-arm64@0.84.0'
+  - '@oxfmt/binding-darwin-arm64@0.84.0'
+  - '@oxfmt/binding-darwin-x64@0.84.0'
+  - '@oxfmt/binding-freebsd-x64@0.84.0'
+  - '@oxfmt/binding-linux-arm-gnueabihf@0.84.0'
+  - '@oxfmt/binding-linux-arm-musleabihf@0.84.0'
+  - '@oxfmt/binding-linux-arm64-gnu@0.84.0'
+  - '@oxfmt/binding-linux-arm64-musl@0.84.0'
+  - '@oxfmt/binding-linux-ppc64-gnu@0.84.0'
+  - '@oxfmt/binding-linux-riscv64-gnu@0.84.0'
+  - '@oxfmt/binding-linux-riscv64-musl@0.84.0'
+  - '@oxfmt/binding-linux-s390x-gnu@0.84.0'
+  - '@oxfmt/binding-linux-x64-gnu@0.84.0'
+  - '@oxfmt/binding-linux-x64-musl@0.84.0'
+  - '@oxfmt/binding-openharmony-arm64@0.84.0'
+  - '@oxfmt/binding-win32-arm64-msvc@0.84.0'
+  - '@oxfmt/binding-win32-ia32-msvc@0.84.0'
+  - '@oxfmt/binding-win32-x64-msvc@0.84.0'
+  - oxfmt@0.84.0
+  - '@oxlint/binding-android-arm-eabi@1.99.0'
+  - '@oxlint/binding-android-arm64@1.99.0'
+  - '@oxlint/binding-darwin-arm64@1.99.0'
+  - '@oxlint/binding-darwin-x64@1.99.0'
+  - '@oxlint/binding-freebsd-x64@1.99.0'
+  - '@oxlint/binding-linux-arm-gnueabihf@1.99.0'
+  - '@oxlint/binding-linux-arm-musleabihf@1.99.0'
+  - '@oxlint/binding-linux-arm64-gnu@1.99.0'
+  - '@oxlint/binding-linux-arm64-musl@1.99.0'
+  - '@oxlint/binding-linux-ppc64-gnu@1.99.0'
+  - '@oxlint/binding-linux-riscv64-gnu@1.99.0'
+  - '@oxlint/binding-linux-riscv64-musl@1.99.0'
+  - '@oxlint/binding-linux-s390x-gnu@1.99.0'
+  - '@oxlint/binding-linux-x64-gnu@1.99.0'
+  - '@oxlint/binding-linux-x64-musl@1.99.0'
+  - '@oxlint/binding-openharmony-arm64@1.99.0'
+  - '@oxlint/binding-win32-arm64-msvc@1.99.0'
+  - '@oxlint/binding-win32-ia32-msvc@1.99.0'
+  - '@oxlint/binding-win32-x64-msvc@1.99.0'
+  - oxlint@1.99.0
   - '@lezer/highlight@1.2.5'
+  - '@storybook/addon-a11y@11.1.0'
+  - '@storybook/addon-docs@11.1.0'
+  - '@storybook/addon-links@11.1.0'
+  - '@storybook/addon-themes@11.1.0'
+  - '@storybook/addon-vitest@11.1.0'
+  - '@storybook/builder-vite@11.1.0'
+  - '@storybook/react-vite@11.1.0'
+  - '@storybook/react@11.1.0'
+  - '@vitejs/plugin-react@6.4.0'
+  - eslint-plugin-storybook@11.1.0
+  - storybook@11.1.0
 
 minimumReleaseAgeExcludePrune: true
 
